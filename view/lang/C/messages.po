@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Friendica\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 16:08+0000\n"
+"POT-Creation-Date: 2026-12-22 09:10+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -76,8 +76,8 @@ msgstr ""
 #: src/Module/Settings/Channels.php:54 src/Module/Settings/Channels.php:135
 #: src/Module/Settings/ContactImport.php:45
 #: src/Module/Settings/ContactImport.php:110
-#: src/Module/Settings/Delegation.php:103 src/Module/Settings/Display.php:94
-#: src/Module/Settings/Display.php:266
+#: src/Module/Settings/Delegation.php:103 src/Module/Settings/Display.php:93
+#: src/Module/Settings/Display.php:262
 #: src/Module/Settings/Profile/Photo/Crop.php:177
 #: src/Module/Settings/Profile/Photo/Index.php:95
 #: src/Module/Settings/RemoveMe.php:93 src/Module/Settings/UserExport.php:73
@@ -93,7 +93,7 @@ msgid "Permission denied."
 msgstr ""
 
 #: mod/message.php:29 mod/message.php:163 src/Content/Nav.php:289
-#: src/Module/Deck.php:87 view/theme/frio/theme.php:231
+#: src/Module/Deck.php:87 view/theme/frio/src/FrioTheme.php:291
 msgid "Messages"
 msgstr ""
 
@@ -474,7 +474,7 @@ msgstr ""
 msgid "Back to viewing"
 msgstr ""
 
-#: src/App.php:451
+#: src/App.php:461
 msgid "Apologies but the website is unavailable at the moment."
 msgstr ""
 
@@ -2195,7 +2195,7 @@ msgstr ""
 #: src/Content/Feature.php:167 src/Content/Widget.php:646
 #: src/Content/Widget/SidebarMenu.php:110 src/Module/Admin/Site.php:480
 #: src/Module/BaseSettings.php:120 src/Module/Channels.php:75
-#: src/Module/Settings/Channels.php:231 src/Module/Settings/Display.php:519
+#: src/Module/Settings/Channels.php:231 src/Module/Settings/Display.php:511
 #: src/Module/Videos.php:177
 msgid "Channels"
 msgstr ""
@@ -2348,11 +2348,11 @@ msgstr ""
 msgid "%1$s tagged %2$s's %3$s with %4$s"
 msgstr ""
 
-#: src/Content/Item.php:427 view/theme/frio/theme.php:252
+#: src/Content/Item.php:427 view/theme/frio/src/FrioTheme.php:317
 msgid "Turn on notifications for this post"
 msgstr ""
 
-#: src/Content/Item.php:428 view/theme/frio/theme.php:269
+#: src/Content/Item.php:428 view/theme/frio/src/FrioTheme.php:334
 msgid "Fetch more replies"
 msgstr ""
 
@@ -2372,9 +2372,9 @@ msgstr ""
 
 #: src/Content/Item.php:433 src/Content/Nav.php:304 src/Model/Contact.php:1359
 #: src/Model/Contact.php:1370 src/Module/Admin/Addons/Details.php:140
-#: src/Module/Admin/Themes/Details.php:85 src/Module/BaseAdmin.php:89
+#: src/Module/Admin/Themes/Details.php:81 src/Module/BaseAdmin.php:89
 #: src/Module/BaseSettings.php:191 src/Module/Welcome.php:39
-#: view/theme/frio/theme.php:232
+#: view/theme/frio/src/FrioTheme.php:292
 msgid "Settings"
 msgstr ""
 
@@ -2432,7 +2432,7 @@ msgstr ""
 
 #: src/Content/Nav.php:105 src/Content/Nav.php:274
 #: src/Content/Widget/SidebarMenu.php:141 src/Module/Help.php:70
-#: view/theme/frio/theme.php:229
+#: view/theme/frio/src/FrioTheme.php:289
 msgid "Home"
 msgstr ""
 
@@ -2466,11 +2466,11 @@ msgstr ""
 
 #: src/Content/Nav.php:209 src/Module/BaseProfile.php:70
 #: src/Module/Media/BaseBrowser.php:92 src/Module/Media/Photo/Browser.php:34
-#: view/theme/frio/theme.php:223
+#: view/theme/frio/src/FrioTheme.php:283
 msgid "Photos"
 msgstr ""
 
-#: src/Content/Nav.php:209 view/theme/frio/theme.php:223
+#: src/Content/Nav.php:209 view/theme/frio/src/FrioTheme.php:283
 msgid "My photos"
 msgstr ""
 
@@ -2496,11 +2496,11 @@ msgstr ""
 #: src/Content/Nav.php:218 src/Module/BaseProfile.php:41
 #: src/Module/BaseSettings.php:86 src/Module/Contact.php:501
 #: src/Module/Contact/Profile.php:449 src/Module/Profile/Profile.php:255
-#: src/Module/Welcome.php:44 view/theme/frio/theme.php:217
+#: src/Module/Welcome.php:44 view/theme/frio/src/FrioTheme.php:277
 msgid "Profile"
 msgstr ""
 
-#: src/Content/Nav.php:218 view/theme/frio/theme.php:217
+#: src/Content/Nav.php:218 view/theme/frio/src/FrioTheme.php:277
 msgid "My profile"
 msgstr ""
 
@@ -2545,7 +2545,7 @@ msgstr ""
 #: src/Content/Nav.php:242 src/Content/Nav.php:307
 #: src/Content/Text/HTML.php:892 src/Module/BaseProfile.php:60
 #: src/Module/Contact.php:205 src/Module/Contact.php:423
-#: src/Module/Contact.php:517 view/theme/frio/theme.php:233
+#: src/Module/Contact.php:517 view/theme/frio/src/FrioTheme.php:293
 msgid "Contacts"
 msgstr ""
 
@@ -2556,8 +2556,8 @@ msgstr ""
 #: src/Content/Nav.php:261 src/Content/Post/Entity/FileKind.php:142
 #: src/Module/BaseProfile.php:81 src/Module/BaseProfile.php:84
 #: src/Module/BaseProfile.php:90 src/Module/BaseProfile.php:93
-#: src/Module/Calendar/Show.php:113 src/Module/Settings/Display.php:520
-#: view/theme/frio/theme.php:224 view/theme/frio/theme.php:230
+#: src/Module/Calendar/Show.php:113 src/Module/Settings/Display.php:512
+#: view/theme/frio/src/FrioTheme.php:284 view/theme/frio/src/FrioTheme.php:290
 msgid "Calendar"
 msgstr ""
 
@@ -2674,7 +2674,7 @@ msgstr ""
 msgid "Account settings"
 msgstr ""
 
-#: src/Content/Nav.php:307 view/theme/frio/theme.php:233
+#: src/Content/Nav.php:307 view/theme/frio/src/FrioTheme.php:293
 msgid "Manage/edit friends and contacts"
 msgstr ""
 
@@ -3870,31 +3870,31 @@ msgstr ""
 msgid "Sat"
 msgstr ""
 
-#: src/Model/Event.php:433 src/Module/Settings/Display.php:491
+#: src/Model/Event.php:433 src/Module/Settings/Display.php:487
 msgid "Sunday"
 msgstr ""
 
-#: src/Model/Event.php:434 src/Module/Settings/Display.php:492
+#: src/Model/Event.php:434 src/Module/Settings/Display.php:488
 msgid "Monday"
 msgstr ""
 
-#: src/Model/Event.php:435 src/Module/Settings/Display.php:493
+#: src/Model/Event.php:435 src/Module/Settings/Display.php:489
 msgid "Tuesday"
 msgstr ""
 
-#: src/Model/Event.php:436 src/Module/Settings/Display.php:494
+#: src/Model/Event.php:436 src/Module/Settings/Display.php:490
 msgid "Wednesday"
 msgstr ""
 
-#: src/Model/Event.php:437 src/Module/Settings/Display.php:495
+#: src/Model/Event.php:437 src/Module/Settings/Display.php:491
 msgid "Thursday"
 msgstr ""
 
-#: src/Model/Event.php:438 src/Module/Settings/Display.php:496
+#: src/Model/Event.php:438 src/Module/Settings/Display.php:492
 msgid "Friday"
 msgstr ""
 
-#: src/Model/Event.php:439 src/Module/Settings/Display.php:497
+#: src/Model/Event.php:439 src/Module/Settings/Display.php:493
 msgid "Saturday"
 msgstr ""
 
@@ -4492,7 +4492,7 @@ msgstr ""
 #: src/Module/Admin/Logs/View.php:101 src/Module/Admin/Queue.php:64
 #: src/Module/Admin/Roles.php:124 src/Module/Admin/Site.php:463
 #: src/Module/Admin/Storage.php:118 src/Module/Admin/Summary.php:227
-#: src/Module/Admin/Themes/Details.php:82 src/Module/Admin/Themes/Index.php:103
+#: src/Module/Admin/Themes/Details.php:78 src/Module/Admin/Themes/Index.php:103
 #: src/Module/Admin/Tos.php:63 src/Module/Moderation/Users/Pending.php:81
 msgid "Administration"
 msgstr ""
@@ -4503,17 +4503,17 @@ msgid "Addons"
 msgstr ""
 
 #: src/Module/Admin/Addons/Details.php:139
-#: src/Module/Admin/Themes/Details.php:84
+#: src/Module/Admin/Themes/Details.php:80
 msgid "Toggle"
 msgstr ""
 
 #: src/Module/Admin/Addons/Details.php:152
-#: src/Module/Admin/Themes/Details.php:92
+#: src/Module/Admin/Themes/Details.php:88
 msgid "Author: "
 msgstr ""
 
 #: src/Module/Admin/Addons/Details.php:153
-#: src/Module/Admin/Themes/Details.php:93
+#: src/Module/Admin/Themes/Details.php:89
 msgid "Maintainer: "
 msgstr ""
 
@@ -4532,7 +4532,7 @@ msgstr ""
 #: src/Module/Settings/Addons.php:70 src/Module/Settings/Connectors.php:154
 #: src/Module/Settings/Connectors.php:251
 #: src/Module/Settings/ContactImport.php:118
-#: src/Module/Settings/Delegation.php:171 src/Module/Settings/Display.php:512
+#: src/Module/Settings/Delegation.php:171 src/Module/Settings/Display.php:504
 #: src/Module/Settings/Features.php:82
 #: src/Module/Settings/Profile/Index.php:265
 msgid "Save Settings"
@@ -4986,11 +4986,11 @@ msgstr ""
 msgid "%s is no valid input for maximum image size"
 msgstr ""
 
-#: src/Module/Admin/Site.php:370 src/Module/Settings/Display.php:284
+#: src/Module/Admin/Site.php:370 src/Module/Settings/Display.php:280
 msgid "No special theme for mobile devices"
 msgstr ""
 
-#: src/Module/Admin/Site.php:387 src/Module/Settings/Display.php:294
+#: src/Module/Admin/Site.php:387 src/Module/Settings/Display.php:290
 #, php-format
 msgid "%s - (Experimental)"
 msgstr ""
@@ -5935,7 +5935,7 @@ msgid "Can be \"all\" or \"tags\". \"all\" means that every public post should b
 msgstr ""
 
 #: src/Module/Admin/Site.php:604 src/Module/Contact/Profile.php:329
-#: src/Module/Settings/Display.php:343 src/Module/Settings/Display.php:374
+#: src/Module/Settings/Display.php:339 src/Module/Settings/Display.php:370
 #: src/Module/Settings/TwoFactor/Index.php:134
 msgid "Disabled"
 msgstr ""
@@ -6228,16 +6228,16 @@ msgstr ""
 msgid "Theme %s failed to install."
 msgstr ""
 
-#: src/Module/Admin/Themes/Details.php:75
+#: src/Module/Admin/Themes/Details.php:71
 msgid "Screenshot"
 msgstr ""
 
-#: src/Module/Admin/Themes/Details.php:83 src/Module/Admin/Themes/Index.php:104
-#: src/Module/BaseAdmin.php:79 src/Module/Settings/Display.php:515
+#: src/Module/Admin/Themes/Details.php:79 src/Module/Admin/Themes/Index.php:104
+#: src/Module/BaseAdmin.php:79 src/Module/Settings/Display.php:507
 msgid "Themes"
 msgstr ""
 
-#: src/Module/Admin/Themes/Embed.php:69
+#: src/Module/Admin/Themes/Embed.php:67
 msgid "Unknown theme."
 msgstr ""
 
@@ -6793,7 +6793,7 @@ msgid "Where does it happen?"
 msgstr ""
 
 #: src/Module/Calendar/Event/Form.php:253 src/Module/Settings/Channels.php:185
-#: src/Module/Settings/Channels.php:218 src/Module/Settings/Display.php:566
+#: src/Module/Settings/Channels.php:218 src/Module/Settings/Display.php:558
 #: src/Module/Settings/TwoFactor/AppSpecific.php:135
 msgid "Description"
 msgstr ""
@@ -11192,7 +11192,7 @@ msgstr ""
 msgid "Your Identity Address is <strong>'%s'</strong> or '%s'."
 msgstr ""
 
-#: src/Module/Settings/Account.php:519 view/theme/frio/config.php:171
+#: src/Module/Settings/Account.php:519 view/theme/frio/src/FrioTheme.php:473
 msgid "Save settings"
 msgstr ""
 
@@ -11525,7 +11525,7 @@ msgid "When selected, the channel results are reshared. This only works for publ
 msgstr ""
 
 #: src/Module/Settings/Channels.php:184 src/Module/Settings/Channels.php:217
-#: src/Module/Settings/Display.php:565
+#: src/Module/Settings/Display.php:557
 msgid "Label"
 msgstr ""
 
@@ -11937,388 +11937,388 @@ msgstr ""
 msgid "No entries."
 msgstr ""
 
-#: src/Module/Settings/Display.php:252
+#: src/Module/Settings/Display.php:248
 msgid "The theme you chose isn't available."
 msgstr ""
 
-#: src/Module/Settings/Display.php:292
+#: src/Module/Settings/Display.php:288
 #, php-format
 msgid "%s - (Unsupported)"
 msgstr ""
 
-#: src/Module/Settings/Display.php:315
+#: src/Module/Settings/Display.php:311
 msgid "Don't update"
 msgstr ""
 
-#: src/Module/Settings/Display.php:316
+#: src/Module/Settings/Display.php:312
 msgid "Update at the top of the page"
 msgstr ""
 
-#: src/Module/Settings/Display.php:317
+#: src/Module/Settings/Display.php:313
 msgid "Always update"
 msgstr ""
 
-#: src/Module/Settings/Display.php:328
+#: src/Module/Settings/Display.php:324
 msgid "Show all comments"
 msgstr ""
 
-#: src/Module/Settings/Display.php:329
+#: src/Module/Settings/Display.php:325
 msgid "Compact conversation view: only comments from the thread author and yourself that form coherent conversation threads"
 msgstr ""
 
-#: src/Module/Settings/Display.php:330
+#: src/Module/Settings/Display.php:326
 msgid "Hide comments in feeds"
 msgstr ""
 
-#: src/Module/Settings/Display.php:344
+#: src/Module/Settings/Display.php:340
 msgid "Color/Black"
 msgstr ""
 
-#: src/Module/Settings/Display.php:345 view/theme/frio/php/scheme.php:96
+#: src/Module/Settings/Display.php:341 view/theme/frio/php/scheme.php:96
 msgid "Black"
 msgstr ""
 
-#: src/Module/Settings/Display.php:346
+#: src/Module/Settings/Display.php:342
 msgid "Color/White"
 msgstr ""
 
-#: src/Module/Settings/Display.php:347
+#: src/Module/Settings/Display.php:343
 msgid "White"
 msgstr ""
 
-#: src/Module/Settings/Display.php:359 src/Module/Settings/Display.php:366
+#: src/Module/Settings/Display.php:355 src/Module/Settings/Display.php:362
 msgid "Theme default"
 msgstr ""
 
-#: src/Module/Settings/Display.php:367
+#: src/Module/Settings/Display.php:363
 msgid "Increased"
 msgstr ""
 
-#: src/Module/Settings/Display.php:368
+#: src/Module/Settings/Display.php:364
 msgid "Large"
 msgstr ""
 
-#: src/Module/Settings/Display.php:372
+#: src/Module/Settings/Display.php:368
 msgid "Color"
 msgstr ""
 
-#: src/Module/Settings/Display.php:373
+#: src/Module/Settings/Display.php:369
 msgid "Monochrome"
 msgstr ""
 
-#: src/Module/Settings/Display.php:379
+#: src/Module/Settings/Display.php:375
 msgid "No preview"
 msgstr ""
 
-#: src/Module/Settings/Display.php:380
+#: src/Module/Settings/Display.php:376
 msgid "No image"
 msgstr ""
 
-#: src/Module/Settings/Display.php:381
+#: src/Module/Settings/Display.php:377
 msgid "Small Image"
 msgstr ""
 
-#: src/Module/Settings/Display.php:382
+#: src/Module/Settings/Display.php:378
 msgid "Large Image"
 msgstr ""
 
-#: src/Module/Settings/Display.php:383
+#: src/Module/Settings/Display.php:379
 msgid "Automatic image size"
 msgstr ""
 
-#: src/Module/Settings/Display.php:511
+#: src/Module/Settings/Display.php:503
 msgid "Display Settings"
 msgstr ""
 
-#: src/Module/Settings/Display.php:513
+#: src/Module/Settings/Display.php:505
 msgid "Content Settings"
 msgstr ""
 
-#: src/Module/Settings/Display.php:514 view/theme/frio/config.php:172
+#: src/Module/Settings/Display.php:506 view/theme/frio/src/FrioTheme.php:474
 #: view/theme/vier/config.php:146
 msgid "Theme settings"
 msgstr ""
 
-#: src/Module/Settings/Display.php:516
+#: src/Module/Settings/Display.php:508
 #, php-format
 msgid "Settings for %s"
 msgstr ""
 
-#: src/Module/Settings/Display.php:517
+#: src/Module/Settings/Display.php:509
 msgid "Note: If you switch the theme, you need to save changes before you can see the settings for the new theme below."
 msgstr ""
 
-#: src/Module/Settings/Display.php:518
+#: src/Module/Settings/Display.php:510
 msgid "Timelines"
 msgstr ""
 
-#: src/Module/Settings/Display.php:521 src/Module/Settings/Features.php:75
+#: src/Module/Settings/Display.php:513 src/Module/Settings/Features.php:75
 msgid "Drag to reorder, use arrow buttons on each item, or tab to item with keyboard and move up/down with arrow keys"
 msgstr ""
 
-#: src/Module/Settings/Display.php:524 src/Module/Settings/Display.php:528
+#: src/Module/Settings/Display.php:516 src/Module/Settings/Display.php:520
 #: src/Module/Settings/Features.php:79
 msgid "Reset order"
 msgstr ""
 
-#: src/Module/Settings/Display.php:534
+#: src/Module/Settings/Display.php:526
 msgid "Theme"
 msgstr ""
 
-#: src/Module/Settings/Display.php:535
+#: src/Module/Settings/Display.php:527
 msgid "Mobile theme"
 msgstr ""
 
-#: src/Module/Settings/Display.php:538
+#: src/Module/Settings/Display.php:530
 msgid "Number of items to display per page:"
 msgstr ""
 
-#: src/Module/Settings/Display.php:538 src/Module/Settings/Display.php:539
+#: src/Module/Settings/Display.php:530 src/Module/Settings/Display.php:531
 msgid "Maximum of 100 items"
 msgstr ""
 
-#: src/Module/Settings/Display.php:539
+#: src/Module/Settings/Display.php:531
 msgid "Number of items to display per page when viewed from mobile device:"
 msgstr ""
 
-#: src/Module/Settings/Display.php:540
+#: src/Module/Settings/Display.php:532
 msgid "Regularly update the timeline"
 msgstr ""
 
-#: src/Module/Settings/Display.php:540
+#: src/Module/Settings/Display.php:532
 msgid "Controls whether new content on network, community and channels is added on top of the timeline. The display page is never updated automatically."
 msgstr ""
 
-#: src/Module/Settings/Display.php:541
+#: src/Module/Settings/Display.php:533
 msgid "Display emojis"
 msgstr ""
 
-#: src/Module/Settings/Display.php:541
+#: src/Module/Settings/Display.php:533
 msgid "When enabled, emoticons are replaced with matching emojis."
 msgstr ""
 
-#: src/Module/Settings/Display.php:542
+#: src/Module/Settings/Display.php:534
 msgid "Enable SPA mode"
 msgstr ""
 
-#: src/Module/Settings/Display.php:542
+#: src/Module/Settings/Display.php:534
 msgid "Warning - Experimental feature: This may lead to errors or unexpected behaviour. When enabled, supported pages are loaded by replacing only the main content instead of reloading the whole browser page, which makes navigation faster."
 msgstr ""
 
-#: src/Module/Settings/Display.php:543
+#: src/Module/Settings/Display.php:535
 msgid "Infinite scroll"
 msgstr ""
 
-#: src/Module/Settings/Display.php:543
+#: src/Module/Settings/Display.php:535
 msgid "Automatic fetch new items when reaching the page end."
 msgstr ""
 
-#: src/Module/Settings/Display.php:544
+#: src/Module/Settings/Display.php:536
 msgid "Enable Smart Threading"
 msgstr ""
 
-#: src/Module/Settings/Display.php:544
+#: src/Module/Settings/Display.php:536
 msgid "Enable the automatic suppression of extraneous thread indentation."
 msgstr ""
 
-#: src/Module/Settings/Display.php:545
+#: src/Module/Settings/Display.php:537
 msgid "Display the Dislike feature"
 msgstr ""
 
-#: src/Module/Settings/Display.php:545
+#: src/Module/Settings/Display.php:537
 msgid "Display the Dislike button and dislike reactions on posts and comments."
 msgstr ""
 
-#: src/Module/Settings/Display.php:546
+#: src/Module/Settings/Display.php:538
 msgid "Display the resharer"
 msgstr ""
 
-#: src/Module/Settings/Display.php:546
+#: src/Module/Settings/Display.php:538
 msgid "Display the first resharer as icon and text on a reshared item."
 msgstr ""
 
-#: src/Module/Settings/Display.php:547
+#: src/Module/Settings/Display.php:539
 msgid "Stay local"
 msgstr ""
 
-#: src/Module/Settings/Display.php:547
+#: src/Module/Settings/Display.php:539
 msgid "Don't go to a remote system when following a contact link."
 msgstr ""
 
-#: src/Module/Settings/Display.php:548
+#: src/Module/Settings/Display.php:540
 msgid "Comments in timelines"
 msgstr ""
 
-#: src/Module/Settings/Display.php:548
+#: src/Module/Settings/Display.php:540
 msgid "Controls which comments are shown below posts on all pages that list posts, like timelines, profiles and contact pages. \"Compact conversation view\" hides replies to filtered-out comments, \"Hide comments in feeds\" shows no comments at all. Single post pages always show the full conversation."
 msgstr ""
 
-#: src/Module/Settings/Display.php:549
+#: src/Module/Settings/Display.php:541
 msgid "Open the post when clicking it"
 msgstr ""
 
-#: src/Module/Settings/Display.php:549
+#: src/Module/Settings/Display.php:541
 msgid "Clicking the text of a post opens its own page. This applies to feeds with compact or hidden comments and to lists that never show comments, like search results and contact posts."
 msgstr ""
 
-#: src/Module/Settings/Display.php:550
+#: src/Module/Settings/Display.php:542
 msgid "Show circles, channels, tags and folders as a menu"
 msgstr ""
 
-#: src/Module/Settings/Display.php:550
+#: src/Module/Settings/Display.php:542
 msgid "Instead of expandable widgets in the sidebar, these entries are shown as a menu at the top of the sidebar. Each entry opens an overview page."
 msgstr ""
 
-#: src/Module/Settings/Display.php:551
+#: src/Module/Settings/Display.php:543
 msgid "Show the post deletion checkbox"
 msgstr ""
 
-#: src/Module/Settings/Display.php:551
+#: src/Module/Settings/Display.php:543
 msgid "Display the checkbox for the post deletion on the network page."
 msgstr ""
 
-#: src/Module/Settings/Display.php:552
+#: src/Module/Settings/Display.php:544
 msgid "Display the event list"
 msgstr ""
 
-#: src/Module/Settings/Display.php:552
+#: src/Module/Settings/Display.php:544
 msgid "Display the birthday reminder and event list on the network page."
 msgstr ""
 
-#: src/Module/Settings/Display.php:553
+#: src/Module/Settings/Display.php:545
 msgid "Link preview mode"
 msgstr ""
 
-#: src/Module/Settings/Display.php:553
+#: src/Module/Settings/Display.php:545
 msgid "Appearance of the link preview that is added to each post with a link."
 msgstr ""
 
-#: src/Module/Settings/Display.php:554
+#: src/Module/Settings/Display.php:546
 msgid "Hide pictures with empty alternative text"
 msgstr ""
 
-#: src/Module/Settings/Display.php:554
+#: src/Module/Settings/Display.php:546
 msgid "Don't display pictures that are missing the alternative text."
 msgstr ""
 
-#: src/Module/Settings/Display.php:555
+#: src/Module/Settings/Display.php:547
 msgid "Hide custom emojis"
 msgstr ""
 
-#: src/Module/Settings/Display.php:555
+#: src/Module/Settings/Display.php:547
 msgid "Don't display custom emojis."
 msgstr ""
 
-#: src/Module/Settings/Display.php:556
+#: src/Module/Settings/Display.php:548
 msgid "Platform icons style"
 msgstr ""
 
-#: src/Module/Settings/Display.php:556
+#: src/Module/Settings/Display.php:548
 msgid "Style of the platform icons"
 msgstr ""
 
-#: src/Module/Settings/Display.php:557
+#: src/Module/Settings/Display.php:549
 msgid "Font"
 msgstr ""
 
-#: src/Module/Settings/Display.php:557
+#: src/Module/Settings/Display.php:549
 msgid "Replace the font of the theme with a font that is easier to read. OpenDyslexic is designed for people with dyslexia, Atkinson Hyperlegible and Luciole for people with low vision, Lexend for a smoother reading flow, Andika for beginning readers."
 msgstr ""
 
-#: src/Module/Settings/Display.php:558
+#: src/Module/Settings/Display.php:550
 msgid "Text spacing"
 msgstr ""
 
-#: src/Module/Settings/Display.php:558
+#: src/Module/Settings/Display.php:550
 msgid "Increase the spacing between letters, words and lines to make texts easier to read. \"Large\" corresponds to the text spacing values of WCAG 2.1 success criterion 1.4.12."
 msgstr ""
 
-#: src/Module/Settings/Display.php:559
+#: src/Module/Settings/Display.php:551
 msgid "Attachment icons style"
 msgstr ""
 
-#: src/Module/Settings/Display.php:559
+#: src/Module/Settings/Display.php:551
 msgid "Style of the file attachment icons"
 msgstr ""
 
-#: src/Module/Settings/Display.php:560
+#: src/Module/Settings/Display.php:552
 msgid "Embed external media"
 msgstr ""
 
-#: src/Module/Settings/Display.php:560
+#: src/Module/Settings/Display.php:552
 msgid "When enabled, media from external sources will be embedded in posts, like for example YouTube or PeerTube videos. When disabled, external media is shown as an attachment or a link."
 msgstr ""
 
-#: src/Module/Settings/Display.php:561
+#: src/Module/Settings/Display.php:553
 msgid "Embed supported media"
 msgstr ""
 
-#: src/Module/Settings/Display.php:561
+#: src/Module/Settings/Display.php:553
 msgid "When enabled, remote media will be embedded in the post instead of using the local player if this is supported by the remote system. This is useful for media where the remote player is better than the local one, like for example Peertube videos."
 msgstr ""
 
-#: src/Module/Settings/Display.php:562
+#: src/Module/Settings/Display.php:554
 msgid "Filter timeline by language"
 msgstr ""
 
-#: src/Module/Settings/Display.php:562
+#: src/Module/Settings/Display.php:554
 msgid "When enabled, only posts in the selected languages are shown in the network timeline."
 msgstr ""
 
-#: src/Module/Settings/Display.php:563
+#: src/Module/Settings/Display.php:555
 msgid "Timeline languages:"
 msgstr ""
 
-#: src/Module/Settings/Display.php:563
+#: src/Module/Settings/Display.php:555
 msgid "Select all the languages you want to see in your timelines. \"Undetermined\" describes all posts for which no language information was detected (e.g. posts with just an image or too little text to be sure of the language)."
 msgstr ""
 
-#: src/Module/Settings/Display.php:567
+#: src/Module/Settings/Display.php:559
 msgid "Channels Widget"
 msgstr ""
 
-#: src/Module/Settings/Display.php:568
+#: src/Module/Settings/Display.php:560
 msgid "Top Menu"
 msgstr ""
 
-#: src/Module/Settings/Display.php:570
+#: src/Module/Settings/Display.php:562
 msgid "Enable timelines that you want to see in the channels widget. Bookmark timelines that you want to see in the top menu."
 msgstr ""
 
-#: src/Module/Settings/Display.php:572
+#: src/Module/Settings/Display.php:564
 msgid "Channel languages:"
 msgstr ""
 
-#: src/Module/Settings/Display.php:572
+#: src/Module/Settings/Display.php:564
 msgid "Select all the languages you want to see in your channels. \"Unspecified\" describes all posts for which no language information was detected (e.g. posts with just an image or too little text to be sure of the language). If you want to see all languages, you will need to select all items in the list."
 msgstr ""
 
-#: src/Module/Settings/Display.php:573
+#: src/Module/Settings/Display.php:565
 msgid "Timeline channels:"
 msgstr ""
 
-#: src/Module/Settings/Display.php:573
+#: src/Module/Settings/Display.php:565
 msgid "Select all the channels that you want to see in your network timeline."
 msgstr ""
 
-#: src/Module/Settings/Display.php:575
+#: src/Module/Settings/Display.php:567
 msgid "Filter channels:"
 msgstr ""
 
-#: src/Module/Settings/Display.php:575
+#: src/Module/Settings/Display.php:567
 #, php-format
 msgid "Select all the channels that you want to use as a filter for your network timeline. All posts from these channels will be hidden. For technical reasons postings that are older than %s will not be filtered."
 msgstr ""
 
-#: src/Module/Settings/Display.php:578
+#: src/Module/Settings/Display.php:570
 msgid "Beginning of week:"
 msgstr ""
 
-#: src/Module/Settings/Display.php:579
+#: src/Module/Settings/Display.php:571
 msgid "Default calendar view:"
 msgstr ""
 
-#: src/Module/Settings/Display.php:579
+#: src/Module/Settings/Display.php:571
 msgid "This setting is also updated whenever you switch the view in your calendar."
 msgstr ""
 
@@ -14091,102 +14091,6 @@ msgstr ""
 msgid "Empty Post"
 msgstr ""
 
-#: view/theme/frio/config.php:166
-msgid "Note"
-msgstr ""
-
-#: view/theme/frio/config.php:166
-msgid "Ensure that the image has the correct permissions, allowing all users to view it."
-msgstr ""
-
-#: view/theme/frio/config.php:173
-msgid "Appearance"
-msgstr ""
-
-#: view/theme/frio/config.php:174
-msgid "Accent color"
-msgstr ""
-
-#: view/theme/frio/config.php:175
-msgid "Copy or paste theme settings"
-msgstr ""
-
-#: view/theme/frio/config.php:175
-msgid "You can copy this text to share your theme settings with others. Pasting here updates the theme settings below. Afterwards, if you want, click the save button below to use the new settings."
-msgstr ""
-
-#: view/theme/frio/config.php:176
-msgid "Navigation bar background color"
-msgstr ""
-
-#: view/theme/frio/config.php:177
-msgid "Navigation bar icon color "
-msgstr ""
-
-#: view/theme/frio/config.php:178
-msgid "Link color"
-msgstr ""
-
-#: view/theme/frio/config.php:179
-msgid "Set the background color"
-msgstr ""
-
-#: view/theme/frio/config.php:180
-msgid "Content background opacity"
-msgstr ""
-
-#: view/theme/frio/config.php:181
-msgid "Set the background image"
-msgstr ""
-
-#: view/theme/frio/config.php:182
-msgid "Background image style"
-msgstr ""
-
-#: view/theme/frio/config.php:185
-msgid "Always open Compose page"
-msgstr ""
-
-#: view/theme/frio/config.php:185
-msgid "If enabled, the button to make a new post always opens a dedicated page (the <a href=\"/compose\">Compose page</a>) instead of a small window on top of the current page. When disabled, the \"Compose page\" can be accessed with a middle click on the button to make a new post, or via a button in the small window."
-msgstr ""
-
-#: view/theme/frio/config.php:186
-msgid "Enable Advanced Composer"
-msgstr ""
-
-#: view/theme/frio/config.php:186
-msgid "When enabled, the Advanced Composer writing assistant will be available in the compose view."
-msgstr ""
-
-#: view/theme/frio/config.php:187
-msgid "Show Navbar Button Labels"
-msgstr ""
-
-#: view/theme/frio/config.php:187
-msgid "Shows or hides the button labels under the main navigation bar buttons."
-msgstr ""
-
-#: view/theme/frio/config.php:188
-msgid "Show Action Button Labels"
-msgstr ""
-
-#: view/theme/frio/config.php:188
-msgid "Shows or hides the button labels under posts and replies."
-msgstr ""
-
-#: view/theme/frio/config.php:192
-msgid "Login page background image"
-msgstr ""
-
-#: view/theme/frio/config.php:196
-msgid "Login page background color"
-msgstr ""
-
-#: view/theme/frio/config.php:196
-msgid "Leave background image and color empty to use theme defaults."
-msgstr ""
-
 #: view/theme/frio/php/Image.php:28
 msgid "Top Banner"
 msgstr ""
@@ -14235,24 +14139,120 @@ msgstr ""
 msgid "Custom"
 msgstr ""
 
-#: view/theme/frio/theme.php:204
+#: view/theme/frio/src/FrioTheme.php:264
 msgid "Guest"
 msgstr ""
 
-#: view/theme/frio/theme.php:207
+#: view/theme/frio/src/FrioTheme.php:267
 msgid "Visitor"
 msgstr ""
 
-#: view/theme/frio/theme.php:224
+#: view/theme/frio/src/FrioTheme.php:284
 msgid "Your calendar"
 msgstr ""
 
-#: view/theme/frio/theme.php:228
+#: view/theme/frio/src/FrioTheme.php:288
 msgid "Back home"
 msgstr ""
 
-#: view/theme/frio/theme.php:228
+#: view/theme/frio/src/FrioTheme.php:288
 msgid "Back to my instance"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:468
+msgid "Note"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:468
+msgid "Ensure that the image has the correct permissions, allowing all users to view it."
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:475
+msgid "Appearance"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:476
+msgid "Accent color"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:477
+msgid "Copy or paste theme settings"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:477
+msgid "You can copy this text to share your theme settings with others. Pasting here updates the theme settings below. Afterwards, if you want, click the save button below to use the new settings."
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:478
+msgid "Navigation bar background color"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:479
+msgid "Navigation bar icon color "
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:480
+msgid "Link color"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:481
+msgid "Set the background color"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:482
+msgid "Content background opacity"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:483
+msgid "Set the background image"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:484
+msgid "Background image style"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:487
+msgid "Always open Compose page"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:487
+msgid "If enabled, the button to make a new post always opens a dedicated page (the <a href=\"/compose\">Compose page</a>) instead of a small window on top of the current page. When disabled, the \"Compose page\" can be accessed with a middle click on the button to make a new post, or via a button in the small window."
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:488
+msgid "Enable Advanced Composer"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:488
+msgid "When enabled, the Advanced Composer writing assistant will be available in the compose view."
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:489
+msgid "Show Navbar Button Labels"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:489
+msgid "Shows or hides the button labels under the main navigation bar buttons."
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:490
+msgid "Show Action Button Labels"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:490
+msgid "Shows or hides the button labels under posts and replies."
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:494
+msgid "Login page background image"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:498
+msgid "Login page background color"
+msgstr ""
+
+#: view/theme/frio/src/FrioTheme.php:498
+msgid "Leave background image and color empty to use theme defaults."
 msgstr ""
 
 #: view/theme/vier/config.php:91
