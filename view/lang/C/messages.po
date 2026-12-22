@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Friendica\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 09:10+0000\n"
+"POT-Creation-Date: 2026-12-22 10:24+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -93,7 +93,7 @@ msgid "Permission denied."
 msgstr ""
 
 #: mod/message.php:29 mod/message.php:163 src/Content/Nav.php:289
-#: src/Module/Deck.php:87 view/theme/frio/src/FrioTheme.php:291
+#: src/Module/Deck.php:87 view/theme/frio/src/FrioTheme.php:302
 msgid "Messages"
 msgstr ""
 
@@ -169,7 +169,7 @@ msgstr ""
 msgid "Insert web link"
 msgstr ""
 
-#: mod/message.php:195 mod/message.php:351 src/App/Page.php:309
+#: mod/message.php:195 mod/message.php:351 src/App/Page.php:311
 #: src/Content/Conversation/PostTemplateBuilder.php:397
 #: src/Content/Conversation/StatusEditor.php:189
 #: src/Module/Item/Compose.php:194 src/Module/Media/BaseBrowser.php:91
@@ -478,183 +478,183 @@ msgstr ""
 msgid "Apologies but the website is unavailable at the moment."
 msgstr ""
 
-#: src/App/Page.php:245
+#: src/App/Page.php:247
 msgid "Delete this item?"
 msgstr ""
 
-#: src/App/Page.php:246
+#: src/App/Page.php:248
 msgid "Block this author? They won't be able to follow you nor see your public posts, and you won't be able to see their posts and their notifications."
 msgstr ""
 
-#: src/App/Page.php:247
+#: src/App/Page.php:249
 msgid "Ignore this author? You won't be able to see their posts and their notifications."
 msgstr ""
 
-#: src/App/Page.php:248
+#: src/App/Page.php:250
 msgid "Collapse this author's posts?"
 msgstr ""
 
-#: src/App/Page.php:249
+#: src/App/Page.php:251
 msgid "Ignore this author's server?"
 msgstr ""
 
-#: src/App/Page.php:250 src/Module/Settings/Server/Action.php:36
+#: src/App/Page.php:252 src/Module/Settings/Server/Action.php:36
 #: src/Module/Settings/Server/Index.php:97
 msgid "You won't see any content from this server including reshares in your Network page, the community pages and individual conversations."
 msgstr ""
 
-#: src/App/Page.php:251
+#: src/App/Page.php:253
 msgid "Do you really want to unfollow this contact?"
 msgstr ""
 
-#: src/App/Page.php:253
+#: src/App/Page.php:255
 msgid "Like not successful"
 msgstr ""
 
-#: src/App/Page.php:254
+#: src/App/Page.php:256
 msgid "Dislike not successful"
 msgstr ""
 
-#: src/App/Page.php:255
+#: src/App/Page.php:257
 msgid "Sharing not successful"
 msgstr ""
 
-#: src/App/Page.php:256
+#: src/App/Page.php:258
 msgid "Attendance unsuccessful"
 msgstr ""
 
-#: src/App/Page.php:257
+#: src/App/Page.php:259
 msgid "Backend error"
 msgstr ""
 
-#: src/App/Page.php:258
+#: src/App/Page.php:260
 msgid "Network error"
 msgstr ""
 
-#: src/App/Page.php:261
+#: src/App/Page.php:263
 msgid "Drop files here to upload"
 msgstr ""
 
-#: src/App/Page.php:262
+#: src/App/Page.php:264
 msgid "Your browser does not support drag and drop file uploads."
 msgstr ""
 
-#: src/App/Page.php:263
+#: src/App/Page.php:265
 msgid "Please use the fallback form below to upload your files like in the olden days."
 msgstr ""
 
-#: src/App/Page.php:264
+#: src/App/Page.php:266
 msgid "File is too big ({{filesize}}MiB). Max filesize: {{maxFilesize}}MiB."
 msgstr ""
 
-#: src/App/Page.php:265
+#: src/App/Page.php:267
 msgid "You can't upload files of this type."
 msgstr ""
 
-#: src/App/Page.php:266
+#: src/App/Page.php:268
 msgid "Server responded with {{statusCode}} code."
 msgstr ""
 
-#: src/App/Page.php:267
+#: src/App/Page.php:269
 msgid "Cancel upload"
 msgstr ""
 
-#: src/App/Page.php:268
+#: src/App/Page.php:270
 msgid "Upload canceled."
 msgstr ""
 
-#: src/App/Page.php:269
+#: src/App/Page.php:271
 msgid "Are you sure you want to cancel this upload?"
 msgstr ""
 
-#: src/App/Page.php:270
+#: src/App/Page.php:272
 msgid "Remove file"
 msgstr ""
 
-#: src/App/Page.php:271
+#: src/App/Page.php:273
 msgid "You can't upload any more files."
 msgstr ""
 
-#: src/App/Page.php:281 src/Content/Nav.php:237 src/Content/Text/HTML.php:881
+#: src/App/Page.php:283 src/Content/Nav.php:237 src/Content/Text/HTML.php:881
 #: src/Module/Deck.php:98 src/Module/Moderation/Blocklist/Contact.php:112
 #: src/Module/Moderation/Blocklist/Server/Index.php:103
 #: src/Module/Search/Index.php:109
 msgid "Search"
 msgstr ""
 
-#: src/App/Page.php:282
+#: src/App/Page.php:284
 msgid "Skin tone"
 msgstr ""
 
-#: src/App/Page.php:283
+#: src/App/Page.php:285
 msgid "Frequently used"
 msgstr ""
 
-#: src/App/Page.php:284
+#: src/App/Page.php:286
 msgid "Smileys & Emotion"
 msgstr ""
 
-#: src/App/Page.php:285
+#: src/App/Page.php:287
 msgid "People & Body"
 msgstr ""
 
-#: src/App/Page.php:286
+#: src/App/Page.php:288
 msgid "Animals & Nature"
 msgstr ""
 
-#: src/App/Page.php:287
+#: src/App/Page.php:289
 msgid "Food & Drink"
 msgstr ""
 
-#: src/App/Page.php:288 src/Module/BaseProfile.php:192
+#: src/App/Page.php:290 src/Module/BaseProfile.php:192
 msgid "Activities"
 msgstr ""
 
-#: src/App/Page.php:289
+#: src/App/Page.php:291
 msgid "Travel & Places"
 msgstr ""
 
-#: src/App/Page.php:290
+#: src/App/Page.php:292
 msgid "Objects"
 msgstr ""
 
-#: src/App/Page.php:291
+#: src/App/Page.php:293
 msgid "Symbols"
 msgstr ""
 
-#: src/App/Page.php:292
+#: src/App/Page.php:294
 msgid "Flags"
 msgstr ""
 
-#: src/App/Page.php:299
+#: src/App/Page.php:301
 msgid "Fetching..."
 msgstr ""
 
-#: src/App/Page.php:300
+#: src/App/Page.php:302
 msgid "Receiving data..."
 msgstr ""
 
-#: src/App/Page.php:301
+#: src/App/Page.php:303
 msgid "Processing..."
 msgstr ""
 
-#: src/App/Page.php:302
+#: src/App/Page.php:304
 msgid "Posting..."
 msgstr ""
 
-#: src/App/Page.php:307
+#: src/App/Page.php:309
 msgid "Timeout"
 msgstr ""
 
-#: src/App/Page.php:308
+#: src/App/Page.php:310
 msgid "The request took too long. Please try again."
 msgstr ""
 
-#: src/App/Page.php:397
+#: src/App/Page.php:399
 msgid "toggle mobile"
 msgstr ""
 
-#: src/App/Page.php:406 src/Module/Admin/Logs/View.php:124
+#: src/App/Page.php:408 src/Module/Admin/Logs/View.php:124
 #: src/Module/Deck.php:114 src/Module/Item/Compose.php:170
 #: src/Module/Item/Compose.php:351 src/Module/Media/BaseBrowser.php:94
 #: view/theme/frio/php/minimal.php:39
@@ -2348,11 +2348,11 @@ msgstr ""
 msgid "%1$s tagged %2$s's %3$s with %4$s"
 msgstr ""
 
-#: src/Content/Item.php:427 view/theme/frio/src/FrioTheme.php:317
+#: src/Content/Item.php:427 view/theme/frio/src/FrioTheme.php:328
 msgid "Turn on notifications for this post"
 msgstr ""
 
-#: src/Content/Item.php:428 view/theme/frio/src/FrioTheme.php:334
+#: src/Content/Item.php:428 view/theme/frio/src/FrioTheme.php:345
 msgid "Fetch more replies"
 msgstr ""
 
@@ -2374,7 +2374,7 @@ msgstr ""
 #: src/Model/Contact.php:1370 src/Module/Admin/Addons/Details.php:140
 #: src/Module/Admin/Themes/Details.php:81 src/Module/BaseAdmin.php:89
 #: src/Module/BaseSettings.php:191 src/Module/Welcome.php:39
-#: view/theme/frio/src/FrioTheme.php:292
+#: view/theme/frio/src/FrioTheme.php:303
 msgid "Settings"
 msgstr ""
 
@@ -2432,7 +2432,7 @@ msgstr ""
 
 #: src/Content/Nav.php:105 src/Content/Nav.php:274
 #: src/Content/Widget/SidebarMenu.php:141 src/Module/Help.php:70
-#: view/theme/frio/src/FrioTheme.php:289
+#: view/theme/frio/src/FrioTheme.php:300
 msgid "Home"
 msgstr ""
 
@@ -2466,11 +2466,11 @@ msgstr ""
 
 #: src/Content/Nav.php:209 src/Module/BaseProfile.php:70
 #: src/Module/Media/BaseBrowser.php:92 src/Module/Media/Photo/Browser.php:34
-#: view/theme/frio/src/FrioTheme.php:283
+#: view/theme/frio/src/FrioTheme.php:294
 msgid "Photos"
 msgstr ""
 
-#: src/Content/Nav.php:209 view/theme/frio/src/FrioTheme.php:283
+#: src/Content/Nav.php:209 view/theme/frio/src/FrioTheme.php:294
 msgid "My photos"
 msgstr ""
 
@@ -2496,11 +2496,11 @@ msgstr ""
 #: src/Content/Nav.php:218 src/Module/BaseProfile.php:41
 #: src/Module/BaseSettings.php:86 src/Module/Contact.php:501
 #: src/Module/Contact/Profile.php:449 src/Module/Profile/Profile.php:255
-#: src/Module/Welcome.php:44 view/theme/frio/src/FrioTheme.php:277
+#: src/Module/Welcome.php:44 view/theme/frio/src/FrioTheme.php:288
 msgid "Profile"
 msgstr ""
 
-#: src/Content/Nav.php:218 view/theme/frio/src/FrioTheme.php:277
+#: src/Content/Nav.php:218 view/theme/frio/src/FrioTheme.php:288
 msgid "My profile"
 msgstr ""
 
@@ -2545,7 +2545,7 @@ msgstr ""
 #: src/Content/Nav.php:242 src/Content/Nav.php:307
 #: src/Content/Text/HTML.php:892 src/Module/BaseProfile.php:60
 #: src/Module/Contact.php:205 src/Module/Contact.php:423
-#: src/Module/Contact.php:517 view/theme/frio/src/FrioTheme.php:293
+#: src/Module/Contact.php:517 view/theme/frio/src/FrioTheme.php:304
 msgid "Contacts"
 msgstr ""
 
@@ -2557,7 +2557,7 @@ msgstr ""
 #: src/Module/BaseProfile.php:81 src/Module/BaseProfile.php:84
 #: src/Module/BaseProfile.php:90 src/Module/BaseProfile.php:93
 #: src/Module/Calendar/Show.php:113 src/Module/Settings/Display.php:512
-#: view/theme/frio/src/FrioTheme.php:284 view/theme/frio/src/FrioTheme.php:290
+#: view/theme/frio/src/FrioTheme.php:295 view/theme/frio/src/FrioTheme.php:301
 msgid "Calendar"
 msgstr ""
 
@@ -2674,7 +2674,7 @@ msgstr ""
 msgid "Account settings"
 msgstr ""
 
-#: src/Content/Nav.php:307 view/theme/frio/src/FrioTheme.php:293
+#: src/Content/Nav.php:307 view/theme/frio/src/FrioTheme.php:304
 msgid "Manage/edit friends and contacts"
 msgstr ""
 
@@ -11192,7 +11192,7 @@ msgstr ""
 msgid "Your Identity Address is <strong>'%s'</strong> or '%s'."
 msgstr ""
 
-#: src/Module/Settings/Account.php:519 view/theme/frio/src/FrioTheme.php:473
+#: src/Module/Settings/Account.php:519 view/theme/frio/src/FrioTheme.php:470
 msgid "Save settings"
 msgstr ""
 
@@ -12034,7 +12034,7 @@ msgstr ""
 msgid "Content Settings"
 msgstr ""
 
-#: src/Module/Settings/Display.php:506 view/theme/frio/src/FrioTheme.php:474
+#: src/Module/Settings/Display.php:506 view/theme/frio/src/FrioTheme.php:471
 #: view/theme/vier/config.php:146
 msgid "Theme settings"
 msgstr ""
@@ -14139,119 +14139,119 @@ msgstr ""
 msgid "Custom"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:264
+#: view/theme/frio/src/FrioTheme.php:275
 msgid "Guest"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:267
+#: view/theme/frio/src/FrioTheme.php:278
 msgid "Visitor"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:284
+#: view/theme/frio/src/FrioTheme.php:295
 msgid "Your calendar"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:288
+#: view/theme/frio/src/FrioTheme.php:299
 msgid "Back home"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:288
+#: view/theme/frio/src/FrioTheme.php:299
 msgid "Back to my instance"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:468
+#: view/theme/frio/src/FrioTheme.php:465
 msgid "Note"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:468
+#: view/theme/frio/src/FrioTheme.php:465
 msgid "Ensure that the image has the correct permissions, allowing all users to view it."
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:475
+#: view/theme/frio/src/FrioTheme.php:472
 msgid "Appearance"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:476
+#: view/theme/frio/src/FrioTheme.php:473
 msgid "Accent color"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:477
+#: view/theme/frio/src/FrioTheme.php:474
 msgid "Copy or paste theme settings"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:477
+#: view/theme/frio/src/FrioTheme.php:474
 msgid "You can copy this text to share your theme settings with others. Pasting here updates the theme settings below. Afterwards, if you want, click the save button below to use the new settings."
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:478
+#: view/theme/frio/src/FrioTheme.php:475
 msgid "Navigation bar background color"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:479
+#: view/theme/frio/src/FrioTheme.php:476
 msgid "Navigation bar icon color "
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:480
+#: view/theme/frio/src/FrioTheme.php:477
 msgid "Link color"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:481
+#: view/theme/frio/src/FrioTheme.php:478
 msgid "Set the background color"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:482
+#: view/theme/frio/src/FrioTheme.php:479
 msgid "Content background opacity"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:483
+#: view/theme/frio/src/FrioTheme.php:480
 msgid "Set the background image"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:484
+#: view/theme/frio/src/FrioTheme.php:481
 msgid "Background image style"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:487
+#: view/theme/frio/src/FrioTheme.php:484
 msgid "Always open Compose page"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:487
+#: view/theme/frio/src/FrioTheme.php:484
 msgid "If enabled, the button to make a new post always opens a dedicated page (the <a href=\"/compose\">Compose page</a>) instead of a small window on top of the current page. When disabled, the \"Compose page\" can be accessed with a middle click on the button to make a new post, or via a button in the small window."
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:488
+#: view/theme/frio/src/FrioTheme.php:485
 msgid "Enable Advanced Composer"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:488
+#: view/theme/frio/src/FrioTheme.php:485
 msgid "When enabled, the Advanced Composer writing assistant will be available in the compose view."
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:489
+#: view/theme/frio/src/FrioTheme.php:486
 msgid "Show Navbar Button Labels"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:489
+#: view/theme/frio/src/FrioTheme.php:486
 msgid "Shows or hides the button labels under the main navigation bar buttons."
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:490
+#: view/theme/frio/src/FrioTheme.php:487
 msgid "Show Action Button Labels"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:490
+#: view/theme/frio/src/FrioTheme.php:487
 msgid "Shows or hides the button labels under posts and replies."
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:494
+#: view/theme/frio/src/FrioTheme.php:491
 msgid "Login page background image"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:498
+#: view/theme/frio/src/FrioTheme.php:495
 msgid "Login page background color"
 msgstr ""
 
-#: view/theme/frio/src/FrioTheme.php:498
+#: view/theme/frio/src/FrioTheme.php:495
 msgid "Leave background image and color empty to use theme defaults."
 msgstr ""
 
